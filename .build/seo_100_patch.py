@@ -37,7 +37,7 @@ TITLES = {
     "index.html": "Sutera Sites - Web Design & Google Ads, Melbourne Trades",
     "services/websites.html": "Web Design Melbourne | Custom Websites | Sutera Sites",
     "services/design.html": "Design & Print Melbourne | Capability Statements | Sutera Sites",
-    "services/social-media.html": "Instagram & Facebook Management Melbourne | Sutera Sites",
+    "services/social-media.html": "Social Media Management Melbourne | Sutera Sites",
     "work/apollo-earthworks.html": "Apollo Earthworks Case Study | Website + Ads | Sutera Sites",
     "work/select-civil.html": "Select Civil Group Case Study | Website + Ads | Sutera Sites",
     "work/grout-academy.html": "Grout Academy Case Study | Logo & Website | Sutera Sites",
